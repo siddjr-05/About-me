@@ -8,6 +8,8 @@ I'm an aspiring software developer pursuing my Bachelor of Technology in **Compu
 
 ### 🚀 Featured Work
 - **[PlacementPrep](https://github.com/siddjr-05/PlacementPrep)** — Resources and preparation for technical placements and coding interviews.
+- **[healthcare-system](https://github.com/siddjr-05/healthcare-system)** — Comprehensive PHP & MySQL Healthcare Management System featuring patient records, appointments, prescriptions, billing, pharmacy inventory, admissions, facilities, and a patient portal.
+- **[business-dashboard](https://github.com/siddjr-05/business-dashboard)** — PHP & MySQL Business Analytics & Operations Dashboard for tracking sales, expenses, business growth, and authentication.
 
 ---
 
