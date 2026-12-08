@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Siddharth P P 👋
 
-<!--
-**siddjr-05/siddjr-05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 3rd Year B.Tech CSBS Student | Thiagarajar College of Engineering
 
-Here are some ideas to get you started:
+I'm an aspiring software developer pursuing my Bachelor of Technology in **Computer Science and Business Systems (CSBS)** at **Thiagarajar College of Engineering**. I enjoy building practical software solutions, strengthening my problem-solving skills, and exploring the intersection of technology and business.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Work
+- **[PlacementPrep](https://github.com/siddjr-05/PlacementPrep)** — Resources and preparation for technical placements and coding interviews.
+
+---
+
+### 🌱 Currently Focused On
+- Data Structures, Algorithms, and Problem Solving
+- Software Development & Core Computer Science Fundamentals
+- Applying CS and Business Systems concepts to real-world projects
+
+---
+
+### 📫 Connect with Me
+- **GitHub:** [@siddjr-05](https://github.com/siddjr-05)
